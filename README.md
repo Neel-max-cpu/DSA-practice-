@@ -592,4 +592,5 @@ just the solution of my leetcode problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0584-find-customer-referee](https://github.com/Neel-max-cpu/DSA-practice-/tree/main/0584-find-customer-referee/) | Easy |
+| [0595-big-countries](https://github.com/Neel-max-cpu/DSA-practice-/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
